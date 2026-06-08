@@ -72,4 +72,17 @@ public class LoginSteps
     	String Expecerroe="Epic sadface: Username and password do not match any user in this service";
         Assert.assertEquals(Actualerror, Expecerroe);
     }
+    @When("user keep blank username and password field")
+    public void user_keep_blank_username_and_password_field()
+    {
+    	loginPage.clickbutton();
+    }
+    @Then("user should get invalid username and password massage")
+    public void user_should_get_invalid_username_and_password_massage()
+    {
+    	String Acterror=loginPage.errormassage();
+    	String Experror="Epic sadface: Username is required";
+    	Assert.assertEquals(Acterror, Experror);
+    }
+
 }
