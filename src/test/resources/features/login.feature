@@ -22,4 +22,10 @@ Given user launches application
 When user enters valid username and invalid password
 Then user should get invalid password massage
 
+Scenario: Verify login with blank username and password
+Given user launches application
+When user keep blank username and password field
+Then user should get invalid username and password massage
+
+
 

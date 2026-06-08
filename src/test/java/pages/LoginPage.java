@@ -23,6 +23,12 @@ public class LoginPage
 
     @FindBy(id = "login-button") private WebElement btnLogin;
     @FindBy(xpath="//h3[@data-test='error']")private WebElement error;
+    
+    
+    public void clickbutton()
+    {
+    	btnLogin.click();
+    }
 
     public void login(String user, String pass) 
     {
